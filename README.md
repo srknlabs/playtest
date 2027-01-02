@@ -2,7 +2,7 @@
 
 Здесь лежит лаунчер. Он сам ставит игру и скачивает обновления. Для первого запуска нужен код, его присылает тот, кто позвал вас в тест.
 
-**[Скачать для Windows](https://github.com/srknlabs/playtest/releases/latest/download/Launcher-Windows.zip)** · **[Скачать для Mac](https://github.com/srknlabs/playtest/releases/latest/download/Launcher-Mac.zip)**
+**[Скачать для Windows](https://woracers.com/download/windows)** · **[Скачать для Mac](https://woracers.com/download/mac)**
 
 Нужен 1 ГБ свободного места. Игра скачает около 400 МБ, дальше только изменения.
 
